@@ -4,9 +4,10 @@ This project is about creating a seamless Pythonic interface to an expanding col
 
 [Stormwater-Management-Model / toolkitapi](https://github.com/OpenWaterAnalytics/Stormwater-Management-Model/tree/toolkitapi)
 
-The objective of pyswmm is to provide a user friendly and flexible interface to support  of the following points:
+The objective of pyswmm is to provide a user friendly and flexible interface to support of the following:
 
 * Parameter Optimization (Parameter **getters and setters**)
 * Streaming Simulation Results During Simulation Time
 * Enhanced Control Rules
 * Pythonic Access to the entire SWMM5 Data Model
+* Report (*.rpt) File Generator Functions
