@@ -7,7 +7,6 @@ This project is about creating a seamless Pythonic interface to an expanding col
 The objective of pyswmm is to provide a user friendly and flexible interface to support  of the following points:
 
 * Parameter Optimization (Parameter **getters and setters**)
-* Enhanced Control Rules
 * Streaming Simulation Results During Simulation Time
-
-
+* Enhanced Control Rules
+* Pythonic Access to the entire SWMM5 Data Model
