@@ -11,3 +11,4 @@ The objective of pyswmm is to provide a user friendly and flexible interface to 
 * Enhanced Control Rules
 * Pythonic Access to the entire SWMM5 Data Model
 * Report (*.rpt) File Generator Functions
+* Using a Wrapper to Load a Flow into a Node
