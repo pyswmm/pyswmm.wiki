@@ -16,38 +16,38 @@ As of 11/03/2016 the following functions functions are supported:
 
 ### Input API
 #### Project
-swmm_getProjectSize
-swmm_getObjectId 
+* swmm_getProjectSize
+* swmm_getObjectId 
 
 #### Node
-swmm_getNodeType 
-swmm_getNodeParam 
+* swmm_getNodeType 
+* swmm_getNodeParam 
 
 #### Link
-swmm_getLinkType 
-swmm_getLinkParam 
-swmm_getLinkConnections 
+* swmm_getLinkType 
+* swmm_getLinkParam 
+* swmm_getLinkConnections 
 
 #### Subcatchment
-swmm_getSubcatchOutConnection 
-swmm_getSubcatchParam 
+* swmm_getSubcatchOutConnection 
+* swmm_getSubcatchParam 
 
 ### Toolkit API
 #### Simulation I/O
-swmm_getVersion
-swmm_open 
-swmm_start 
-swmm_step 
-swmm_stride
-swmm_end 
-swmm_report
-swmm_close 
-swmmExec
-swmm_run 
-swmm_getMassBalErr 
+* swmm_getVersion
+* swmm_open 
+* swmm_start 
+* swmm_step 
+* swmm_stride
+* swmm_end 
+* swmm_report
+* swmm_close 
+* swmmExec
+* swmm_run 
+* swmm_getMassBalErr 
 
 #### Get Result (or Stream Result)
-swmm_getNodeResult 
+* swmm_getNodeResult 
 
 
  
