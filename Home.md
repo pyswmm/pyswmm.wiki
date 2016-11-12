@@ -19,3 +19,4 @@ The objective of pyswmm is to provide a user friendly and flexible interface to 
 
 
 [![Stream Results and Adjust Weir Setting][images/LiveStream.png]](https://youtu.be/U5Z0NXTEjHE?v=YOUTUBE_VIDEO_ID_HERE "PySWMM")
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/U5Z0NXTEjHE/0.jpg)](http://www.youtube.com/watch?v=U5Z0NXTEjHE)
