@@ -16,3 +16,6 @@ The objective of pyswmm is to provide a user friendly and flexible interface to 
 * Pythonic Access to the entire SWMM5 Data Model
 * Report (*.rpt) File Generator Functions
 * Using a Wrapper to Load a Flow into a Node
+
+
+[![Stream Results and Adjust Weir Setting](images/LiveStream.png)](https://youtu.be/U5Z0NXTEjHE?v=YOUTUBE_VIDEO_ID_HERE "PySWMM")

@@ -12,7 +12,7 @@ The Toolkit API on SWMM is mainly for interfacing with the simulation.  The Tool
 Exposing the SWMM5 data model will help begin the process of building a complete Input API.  A complete Input API will allow model objects to be created and destroyed.  For instance, the ```swmm_open``` function is called and an *.inp is parsed out an all attributes are placed inside the SWMM5 data model.  A compete input API will allow the user to add and remove hydralic components (such as junctions).  Moreover, once the input API is exposed and complete, we can move away from the using the traditional text-based input file and fill the swmm data model from any source.  
 
 ## Development to date:
-As of 11/03/2016 the following functions functions are supported:
+As of 11/02/2016 the following functions functions are supported:
 
 ### Input API
 #### Project
@@ -27,6 +27,7 @@ As of 11/03/2016 the following functions functions are supported:
 * swmm_getLinkType 
 * swmm_getLinkParam 
 * swmm_getLinkConnections 
+* swmm_setLinkSetting
 
 #### Subcatchment
 * swmm_getSubcatchOutConnection 
@@ -48,6 +49,6 @@ As of 11/03/2016 the following functions functions are supported:
 
 #### Get Result (or Stream Result)
 * swmm_getNodeResult 
-
-
+* swmm_getLinkResult
+* swmm_getSubcatchResult
  
