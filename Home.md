@@ -2,7 +2,7 @@ Welcome to the pyswmm wiki!
 
 Documentation for using PYSWMM can be found: 
 
-[![Documentation Status](https://readthedocs.org/projects/pyswmm/badge/?version=inputapienhancements)](http://pyswmm.readthedocs.io/en/inputapienhancements/?badge=inputapienhancements)
+[![Documentation Status](https://readthedocs.org/projects/pyswmm/badge/?version=latest)](http://pyswmm.readthedocs.io/en/latest/?badge=latest)
 
 This project is about creating a seamless Pythonic interface to an expanding collection of API functions on USEPA-SWMM5. The Input and Toolkit APIs being developed on USEPA-SWMM5 can be found under the OpenWaterAnalytics Group page via the following link:
 
