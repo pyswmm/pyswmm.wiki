@@ -16,22 +16,19 @@ bugs or add new features yourself, then probably you are a User (you can upgrade
 yourself to a Developer later if you need to).
 
 Users will want to take the "official" version of the software, make a copy of
-it on their own computer, and run the code from there. Using ``spyder``
+it on their own computer, and run the code from there. Using ``pyswmm``
 repository as an example, this is done on the command line like this:
 
-    $ git clone https://github.com/spyder-ide/spyder.git
-    $ cd spyder
-    $ python bootstrap.py
+    $ git clone https://github.com/OpenWaterAnalytics/pyswmm.git
+    $ cd pyswmm
 
-The `git clone` command will create a folder ``spyder`` in the current
-directory to store the source code, and the `python bootstrap.py`
-command will run the cloned version of Spyder. `bootstrap.py` is a script specific to Spyder that allows for an easy use of Spyder without the need to run an installer. The only thing you really need to decide first is where on
-your computer to store the source code. When you want to update ``spyder`` to a
+The `git clone` command will create a folder ``pyswmm`` in the current
+directory to store the source code. The only thing you really need to decide first is where on
+your computer to store the source code. When you want to update ``pyswmm`` to a
 newer version of the source code and run it, just go back to that folder in your terminal
 and type:
 
     $ git pull
-    $ python bootstrap.py
 
 What is actually happening under the hood when you do these things? In addition
 to making you a local copy of the source code, the initial `git clone`
@@ -39,14 +36,14 @@ command sets up a relationship between that folder on your computer and the
 "origin" of the code. You can see this by typing:
 
     $ git remote -v
-    origin	https://github.com/spyder-ide/spyder.git (fetch)
-    origin	https://github.com/spyder-ide/spyder.git (push)
+    origin	https://github.com/OpenWaterAnalytics/pyswmm.git (fetch)
+    origin	https://github.com/OpenWaterAnalytics/pyswmm.git (push)
 
 This tells you that `git` knows about two "remote" addresses of
-``spyder``: one to ``fetch`` new changes from (if the source code gets updated
+``pyswmm``: one to ``fetch`` new changes from (if the source code gets updated
 by someone else), and one to ``push`` new changes to (if you make changes that
 you want to share). In this case the two addresses both point to the "official"
-version of the ``spyder`` software, and because you're a User, you won't
+version of the ``pyswmm`` software, and because you're a User, you won't
 actually be allowed to ``push`` any changes you make: the ``remote`` copy that
 your computer calls ``origin`` is picky about who it allows to make changes
 (i.e., only the [Maintainers](#Maintainers) can).
@@ -54,7 +51,7 @@ your computer calls ``origin`` is picky about who it allows to make changes
 The initial `git clone` command also automatically gives your local copy
 of the code a "branch" name. You probably won't need to use this functionality,
 but the short explanation is that `git` allows you to add, delete, and
-change files within the ``spyder`` directory and then easily go back to where
+change files within the ``pyswmm`` directory and then easily go back to where
 you started from in case your changes didn't work. One way `git` enables
 this is by having different "branches" of the same source code, and by default
 it creates a branch called "master" when it first clones the remote repository
@@ -64,9 +61,9 @@ to your computer:
     * master
 
 The asterisk means that ``master`` is the currently active branch. Later, if you
-update ``spyder`` to a newer version using `git pull`, what `git`
+update ``pyswmm`` to a newer version using `git pull`, what `git`
 is really doing is `git pull origin master`, i.e., pulling changes that
-exist in the ``origin`` copy of ``spyder`` into your local ``master`` branch.
+exist in the ``origin`` copy of ``pyswmm`` into your local ``master`` branch.
 
 # <a name="Developers"></a>Developers
 
@@ -93,31 +90,31 @@ associated with some number of remote repositories on
 about any number of remote repositories, and users get to name those remote
 repositories whatever they want. Here is a diagram of the connections between
 the remote repositories on GitHub and the local computers of each of three
-collaborators on the ``spyder`` project:
+collaborators on the ``pyswmm`` project:
 
-![Git Workflow](https://github.com/goanpeca/spyder-img-src/blob/master/img-src/git-flow-diagram.png)
+![Git Workflow](https://github.com/goanpeca/spyder-img-src/raw/master/img-src/git-flow-diagram.png)
 
 Developers (like ``blink1073`` in the diagram) typically first go to the
-[official repo of the project](https://github.com/spyder-ide/spyder)
+[official repo of the project](https://github.com/OpenWaterAnalytics/pyswmm)
 and [fork](https://help.github.com/articles/fork-a-repo/) the repository so
 that their changes can be sandboxed. The convention is to then set up their
 local copy of the codebase with their own fork as the remote ``origin``, and
 connect to the official remote repo with the name ``upstream``. So after forking
-[spyder](https://github.com/spyder-ide/spyder) to his own GitHub account, user
+[pyswmm](https://github.com/OpenWaterAnalytics/pyswmm) to his own GitHub account, user
 ``blink1073`` would run::
 
-    $ git clone https://github.com/blink1073/spyder.git
-    $ cd spyder
-    $ git remote add upstream https://github.com/spyder-ide/spyder.git
+    $ git clone https://github.com/blink1073/pyswmm.git
+    $ cd pyswmm
+    $ git remote add upstream https://github.com/OpenWaterAnalytics/pyswmm.git
 
 Now this user has the standard ``origin``/``upstream`` configuration, as seen
 below. Note the difference in the URIs between ``origin`` and ``upstream``:
 
     $ git remote -v
-    origin	https://github.com/blink1073/spyder.git (fetch)
-    origin	https://github.com/blink1073/spyder.git (push)
-    upstream	git://github.com/spyder-ide/spyder.git (fetch)
-    upstream	git://github.com/spyder-ide/spyder.git (push)
+    origin	https://github.com/blink1073/pyswmm.git (fetch)
+    origin	https://github.com/blink1073/pyswmm.git (push)
+    upstream	git://github.com/OpenWaterAnalytics/pyswmm.git (fetch)
+    upstream	git://github.com/OpenWaterAnalytics/pyswmm.git (push)
     $ git branch
     * master
 
@@ -145,7 +142,7 @@ This creates a new branch called ``fix_branch`` on the local machine, checks out
 that branch, adds a file, commits the change to the branch, and then pushes the
 branch to a new remote branch (also called ``fix_branch``) on the ``origin``
 repo (i.e., their fork of the official repo). ``blink1073`` could then navigate
-to [the website of the upstream repository](http://github.com/spyder-ide/spyder/)
+to [the website of the upstream repository](http://github.com/pyswmm/pyswmm/)
 and they would find a nice **Pull Request** button available.
 
 [Maintainers](#Maintainers) would then typically comment on the pull request and ask for
@@ -206,22 +203,22 @@ their fork. Having a repo set up with `git://` access instead of
 starting from scratch, a maintainer ``ccordoba12`` might fork the upstream repo
 and then do::
 
-    $ git clone git@github.com:/ccordoba12/spyder
-    $ cd spyder
-    $ git remote add upstream git@github.com:/spyder-ide/spyder.git
-    $ git remote add blink git://github.com/blink1073/spyder.git
+    $ git clone git@github.com:/ccordoba12/pyswmm
+    $ cd pyswmm
+    $ git remote add upstream git@github.com:/OpenWaterAnalytics/pyswmm.git
+    $ git remote add blink git://github.com/blink1073/pyswmm.git
 
 Now the maintainer's local repository has push/pull access to their own personal
 development fork and the upstream repo, and has read-only access to
 ``blink1073``'s fork:
 
     $ git remote -v
-    origin	git@github.com:/ccordoba12/spyder.git (fetch)
-    origin	git@github.com:/ccordoba12/spyder.git (push)
-    blink	git://github.com/blink1073/spyder.git (fetch)
-    blink	git://github.com/blink1073/spyder.git (push)
-    upstream	git@github.com:/spyder-ide/spyder.git (fetch)
-    upstream	git@github.com:/spyder-ide/spyder.git (push)
+    origin	git@github.com:/ccordoba12/pyswmm.git (fetch)
+    origin	git@github.com:/ccordoba12/pyswmm.git (push)
+    blink	git://github.com/blink1073/pyswmm.git (fetch)
+    blink	git://github.com/blink1073/pyswmm.git (push)
+    upstream	git@github.com:/OpenWaterAnalytics/pyswmm.git (fetch)
+    upstream	git@github.com:/OpenWaterAnalytics/pyswmm.git (push)
 
 Let's say ``blink1073`` has opened a PR on Github, and the maintainer wants
 to test out the code. This can be done this way:
@@ -231,7 +228,7 @@ to test out the code. This can be done this way:
 
 The first command allows the local repository to know about the changes (if
 any) that have occurred on ``blink1073``'s fork of the project
-*<github.com/blink1073/spyder.git>*.
+*<github.com/blink1073/pyswmm.git>*.
 In this case, a new branch named ``fix_branch`` has been added.
 
 The second command is more complex. `git checkout -b $NAME` is a command
@@ -239,7 +236,7 @@ that first creates a branch named `$NAME`, then checks it out. The
 additional argument `blink/fix_branch` tells `git` to make the
 branch track changes from the remote branch ``fix_branch`` in the remote
 repository known as ``blink``, which you may recall points to
-*<github.com/blink1073/spyder.git>*. The full command can thus be interpreted
+*<github.com/blink1073/pyswmm.git>*. The full command can thus be interpreted
 in human-readable form as "create and check out a branch named
 ``blink_branch`` that tracks the changes in the branch
 ``fix_branch`` from the remote repo named ``blink``". The maintainer can
@@ -294,7 +291,7 @@ Now we are ready for rebasing, open a command prompt, and go to your local repos
 
 &nbsp;&nbsp;&nbsp;&nbsp;`git pull upstream master`
 
-**3.) Update your remote master branch (on your fork) with the latest changes from the master branch in the Spyder repository (that you just pulled)**
+**3.) Update your remote master branch (on your fork) with the latest changes from the master branch in the PySwmm repository (that you just pulled)**
 
 &nbsp;&nbsp;&nbsp;&nbsp;`git push origin master`
 
